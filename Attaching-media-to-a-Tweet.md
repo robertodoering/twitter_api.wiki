@@ -8,8 +8,6 @@ To attach media (images / GIFs / videos) to a Tweet, we first have to upload the
 
 More specifications and recommendations are listed [here](https://developer.twitter.com/en/docs/media/upload-media/uploading-media/media-best-practices).
 
----
-
 ## Chunked media upload
 * The upload is initialized using `twitterApi.mediaService.uploadInit(...)`
 * Each chunk of the media is uploaded using `twitterApi.mediaService.uploadAppend(...)`
