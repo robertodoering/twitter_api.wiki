@@ -9,8 +9,8 @@ To attach media (images / GIFs / videos) to a Tweet, we first have to upload the
 More specifications and recommendations are listed [here](https://developer.twitter.com/en/docs/media/upload-media/uploading-media/media-best-practices).
 
 ## Chunked media upload
-* The upload is initialized using `twitterApi.mediaService.uploadInit(...)`
-* Each chunk of the media is uploaded using `twitterApi.mediaService.uploadAppend(...)`
+* The upload is initialized using `twitterApi.mediaService.uploadInit(...)`.
+* Each chunk of the media is uploaded using `twitterApi.mediaService.uploadAppend(...)`.
 * After the full media is uploaded, `twitterApi.mediaService.uploadFinalize(...)` finalizes the upload.
 * After finalizing the upload, it may be necessary to wait for Twitter to process the upload to proceed with the Tweet creation. `twitterApi.mediaService.uploadStatus(...)` can be used to periodically poll for updates of the media processing operation until a succeeded status is returned and the media can be attached to the Tweet.
 
@@ -93,10 +93,10 @@ Future<UploadStatus> _waitForUploadCompletion({
   final UploadStatus uploadStatus =
       await twitterApi.mediaService.uploadStatus(mediaId: mediaId);
 
-  if (uploadStatus.processingInfo.succeeded) {
+  if (uploadStatus?.processingInfo?.succeeded == true) {
     // upload processing has succeeded
     return uploadStatus;
-  } else if (uploadStatus.processingInfo.inProgress) {
+  } else if (uploadStatus?.processingInfo?.inProgress == true) {
     // upload is still processing, need to wait longer
     return _waitForUploadCompletion(
       mediaId: mediaId,
