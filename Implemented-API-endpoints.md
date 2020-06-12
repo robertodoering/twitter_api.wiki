@@ -1,6 +1,8 @@
 ## Todo list of implemented API endpoints
 Based on the format from the [Twitter API documentation](https://developer.twitter.com/en/docs).
 
+If an endpoint has not yet been implemented, it can still be requested by [making a custom request to the Twitter API](https://github.com/robertodoering/twitter_api/wiki/Making-a-custom-request-to-the-Twitter-API).
+
 - Accounts and users
   - [ ] Manage account settings and profile
   - [ ] Mute, block, and report users
