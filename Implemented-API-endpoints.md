@@ -12,7 +12,7 @@ If an endpoint has not yet been implemented, it can still be requested by [makin
     - [ ] friends/ids
     - [x] friends/list
     - [ ] friendships/incoming
-    - [ ] friendships/lookup
+    - [x] friendships/lookup
     - [ ] friendships/no_retweets/ids
     - [ ] friendships/outgoing
     - [ ] friendships/show
