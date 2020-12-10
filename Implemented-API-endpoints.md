@@ -59,7 +59,8 @@ If an endpoint has not yet been implemented, it can still be requested by [makin
     - [ ] media/subtitles/create
 
 - Trends
-  - not yet implemented
+  - [x] Get trends near a location
+  - [x] Get locations with trending topics
 
 - Geo
   - not yet implemented
