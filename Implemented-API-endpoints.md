@@ -22,7 +22,7 @@ If an endpoint has not yet been implemented, it can still be requested by [makin
     - [x] friendships/create
     - [x] friendships/destroy
     - [ ] friendships/update
-  - [ ] Create and manage lists
+  - [x] Create and manage lists
 
 - Tweets
   - [ ] Post, retrieve, and engage with Tweets
